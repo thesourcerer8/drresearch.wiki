@@ -14,7 +14,13 @@ https://github.com/thesourcerer8/alcorhack/
 
 Samsung EVO840 research:
 http://futureware.at/~philipp/ssd/TheMissingManual.pdf
+Diagnostics:
+https://github.com/thesourcerer8/SSDdiag
 
 Dump Viewer: dmpview:
 https://youtu.be/cZzsXb6ncvI
+SuperZoom:
 https://youtu.be/IwENuxvic-4
+
+NAND Flash Reader / Controller:
+https://github.com/thesourcerer8/nand_controller/
